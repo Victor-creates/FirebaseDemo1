@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8.0dip"
+    app:cardCornerRadius="8.0dip"
+    app:cardElevation="4.0dip">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16.0dip">
+
+        <TextView
+            android:id="@+id/tvQuestNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nombre de la Quest"
+            android:textAppearance="?attr/textAppearanceHeadline6"
+            android:textColor="@color/black" />
+
+        <TextView
+            android:id="@+id/tvQuestDescripcion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4.0dip"
+            android:text="Descripción de la tarea"
+            android:textAppearance="?attr/textAppearanceBody2" />
+
+        <TextView
+            android:id="@+id/tvQuestPrioridad"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8.0dip"
+            android:background="@drawable/bg_priority"
+            android:paddingStart="8.0dip"
+            android:paddingEnd="8.0dip"
+            android:paddingTop="2.0dip"
+            android:paddingBottom="2.0dip"
+            android:text="Prioridad: 1"
+            android:textAppearance="?attr/textAppearanceCaption"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
